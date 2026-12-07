@@ -1,0 +1,136 @@
+# Butterfly 主题配置（只写了和默认值不同的部分）
+# 全部可用选项见 node_modules/hexo-theme-butterfly/_config.yml
+# 文档：https://butterfly.js.org/
+
+nav:
+  logo: /img/logo.svg
+  display_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-home
+  博文总览: /archives/ || fas fa-archive
+  实验室||fas fa-flask:
+    成员: /members/ || fas fa-users
+    荣誉: /honors/ || fas fa-trophy
+    照片: /photo/ || fas fa-images
+  关于||fas fa-circle-info:
+    实验室介绍: /about/ || fas fa-school
+    赛事介绍: /contests/ || fas fa-flag-checkered
+    入门指南: /guide/ || fas fa-compass
+
+favicon: /img/logo.svg
+
+avatar:
+  img: /img/logo.svg
+  effect: false
+
+# 顶部横幅：暂时用渐变色，之后可以换成照片路径，如 /img/banner.jpg
+default_top_img: linear-gradient(135deg, #4a9fe0 0%, #6ebcf2 50%, #a5d8f8 100%)
+index_img: linear-gradient(135deg, #4a9fe0 0%, #6ebcf2 50%, #a5d8f8 100%)
+footer_img: false
+
+# 文章没有封面时使用的默认封面
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /img/cover-default.svg
+
+# 首页大标题下的打字机副标题
+subtitle:
+  enable: true
+  effect: true
+  source: false
+  sub:
+    - 哈尔滨理工大学 ACM 程序设计集训队
+    - ICPC · CCPC · 天梯赛 · 蓝桥杯
+    - 每年秋季面向全校招新，不限专业，不要求基础
+
+index_layout: 3
+index_post_content:
+  method: 2
+  length: 160
+
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: false
+  custom_text: 哈尔滨理工大学 ACM 程序设计集训队
+
+aside:
+  enable: true
+  position: right
+  card_author:
+    enable: true
+    description: 哈尔滨理工大学 ACM 程序设计集训队
+    button:
+      enable: true
+      icon: fas fa-user-plus
+      text: 加入我们
+      link: /profile/guide/
+  card_announcement:
+    enable: true
+    content: （示例公告）招新群：QQ 群号待填。宣讲会时间地点待填。
+  card_recent_post:
+    enable: true
+    limit: 5
+  card_categories:
+    enable: true
+  card_tags:
+    enable: true
+  card_archives:
+    enable: true
+    type: yearly
+    format: YYYY年
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+
+# 侧栏头像下的图标链接，地址待填
+social:
+  fab fa-github: https://github.com/ || GitHub || '#24292e'
+  fas fa-envelope: mailto:example@example.com || 邮箱 || '#5aaeeb'
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
+
+# 公式（题解常用）
+math:
+  use: mathjax
+  per_page: false
+
+search:
+  use: local_search
+  placeholder: 搜索文章
+
+lightbox: fancybox
+
+theme_color:
+  enable: true
+  main: "#5aaeeb"
+  paginator: "#5aaeeb"
+  button_hover: "#8cc8f5"
+  text_selection: "#5aaeeb"
+  link_color: "#3d97dc"
+  meta_color: "#7b8ea3"
+  hr_color: "#bfe0f8"
+  toc_color: "#5aaeeb"
+  blockquote_padding_color: "#5aaeeb"
+  blockquote_background_color: "#eef7fe"
+  scrollbar_color: "#8cc8f5"
+
+rounded_corners_ui: true
+enter_transitions: true
+
+# 关掉横幅和页脚上的深色遮罩，保持淡蓝色；换成照片横幅后建议把 header 改回 true
+mask:
+  header: false
+  footer: false

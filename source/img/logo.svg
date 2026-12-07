@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#4a9fe0"/>
+  <path d="M32 10c-10 0-17 7.5-17 17 0 9 6.500 15.500 14 17.500l-2 4h10l-2-4c7.500-2 14-8.500 14-17.500 0-9.500-7-17-17-17z" fill="#fff"/>
+  <path d="M32 49c-2 4 3 5 0 9" stroke="#fff" stroke-width="2.500" fill="none" stroke-linecap="round"/>
+  <text x="32" y="34" font-family="Arial, sans-serif" font-weight="700" font-size="17" text-anchor="middle" fill="#4a9fe0">AC</text>
+</svg>
