@@ -12,6 +12,6 @@ tags: [比赛]
 某月某日，某某赛事在某地举行。我校派出若干支队伍参赛，最终获得某某奖项。
 
 {% gallery %}
-![比赛现场](/profile/photo/img/placeholder-3.svg)
-![颁奖](/profile/photo/img/placeholder-4.svg)
+![比赛现场](/photo/img/placeholder-3.svg)
+![颁奖](/photo/img/placeholder-4.svg)
 {% endgallery %}

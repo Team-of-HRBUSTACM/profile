@@ -72,7 +72,7 @@ aside:
       enable: true
       icon: fas fa-user-plus
       text: 加入我们
-      link: /profile/guide/
+      link: /guide/
   card_announcement:
     enable: true
     content: （示例公告）招新群：QQ 群号待填。宣讲会时间地点待填。

@@ -13,9 +13,9 @@ timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-# 仓库 Team-of-HRBUSTACM/profile 的 GitHub Pages 地址；root 必须和仓库名一致
-url: https://team-of-hrbustacm.github.io/profile
-root: /profile/
+# 站点已绑定自定义域名 hrbustacm.cn，部署在域名根路径下，root 必须为 /
+url: https://hrbustacm.cn
+root: /
 permalink: posts/:title/
 permalink_defaults:
 pretty_urls:
